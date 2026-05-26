@@ -3,10 +3,68 @@
     max-width: 1000px;
     box-sizing: border-box;
     margin: auto
-    
 }
+body{
+    background-image: url(/dolgozat_9_iru/kepek/footer/body.png);
+}
+header{
+    background-image: url(/dolgozat_9_iru/kepek/footer/header.png);
+}
+h1{
+    text-align: center;
+    text-transform: uppercase;
 
+}
+p{
+    color: rgb(9, 150, 114);
+    gap: 1.6rem;
+}
 nav{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    background-image: url();
 }
+img{
+    width: 100%;
+}
+
+.fotarolo{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+footer{
+    background-image: url(/dolgozat_9_iru/kepek/footer/header.png);
+}
+.lablec{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+
+}
+a{
+    font-size: 3em;
+}
+a:hover{
+    color: darkblue;
+}
+
+@media screen and (max-width: 600px) {
+    .fotarolo{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    nav{
+            display: grid;
+        grid-template-columns: 1fr;
+    }
+    footer{
+        display: grid;
+        grid-template-columns: 1fr;
+
+    }
+    .naviacio{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    
+}
+    
