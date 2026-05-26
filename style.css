@@ -22,12 +22,14 @@ p{
 nav{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-    background-image: url();
+    background-image: url(/dolgozat_9_iru/kepek/footer/header.png);
 }
 img{
     width: 100%;
 }
-
+h2{
+    text-align: center;
+}
 .fotarolo{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -40,9 +42,7 @@ footer{
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 
 }
-a{
-    font-size: 3em;
-}
+
 a:hover{
     color: darkblue;
 }
@@ -52,11 +52,11 @@ a:hover{
         display: grid;
         grid-template-columns: 1fr;
     }
-    nav{
+    .navigacio{
             display: grid;
         grid-template-columns: 1fr;
     }
-    footer{
+    .lablec{
         display: grid;
         grid-template-columns: 1fr;
 
